@@ -1,11 +1,11 @@
 <!-- date: 2026-12-07 -->
 
-# A month without morning dashboards
+# Một tháng không mở dashboard vào buổi sáng
 
-One morning I opened my laptop to write and spent forty minutes staring at yesterday’s charts.
+Có hôm mình mở laptop để viết, rồi dành bốn mươi phút nhìn biểu đồ của hôm qua.
 
-I started leaving a draft open at the end of the day. The next morning the cursor was right where I had stopped writing.
+Mình thử để sẵn một file nháp trên màn hình vào cuối ngày. Sáng hôm sau, con trỏ nằm đúng chỗ câu văn còn dang dở.
 
-## What stuck
+## Thứ mình giữ lại
 
-Before I close the lid, I leave myself one question for tomorrow. It makes starting easier.
+Trước khi đóng máy, mình viết một câu hỏi cho ngày mai. Việc bắt đầu dễ hơn hẳn.

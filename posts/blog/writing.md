@@ -1,11 +1,11 @@
 <!-- date: 2026-11-14 -->
 
-# Writing notes I can still understand six months later
+# Ghi chép để sáu tháng sau vẫn hiểu
 
-I used to keep a folder full of shell commands without any explanations.
+Mình từng có một thư mục đầy lệnh shell không kèm lời giải thích.
 
-Six months later, I could no longer remember which command belonged to which environment.
+Sáu tháng sau, mình không còn nhớ lệnh nào dành cho môi trường nào.
 
-## My new template
+## Mẫu ghi chép mới
 
-Start with the symptom. Then write down how to check it and what result to expect.
+Ghi triệu chứng trước, sau đó là cách kiểm tra và kết quả mong đợi.

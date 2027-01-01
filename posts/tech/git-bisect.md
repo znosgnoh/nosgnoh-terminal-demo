@@ -1,12 +1,12 @@
 <!-- date: 2026-11-29 -->
 
-# Git bisect and a midnight bug hunt
+# Git bisect và lần săn bug lúc nửa đêm
 
-The last release worked. The main branch failed. Between them sat 86 commits.
+Bản release cũ vẫn chạy. Nhánh main thì lỗi. Ở giữa là 86 commit.
 
-I wrote a small test that reproduced the bug and let Git cut the search space in half at each step.
+Mình viết một test nhỏ tái hiện lỗi rồi để Git chia đôi khoảng tìm kiếm.
 
-## Automate the test
+## Chạy test tự động
 
 ~~~bash
 git bisect start HEAD v1.2.0
@@ -14,4 +14,4 @@ git bisect run npm test
 git bisect reset
 ~~~
 
-The test needs to exit with a nonzero status when it reproduces the bug.
+Test phải trả mã thoát khác 0 khi gặp lỗi.

@@ -1,11 +1,11 @@
 <!-- date: 2026-11-21 -->
 
-# Session 03 — Reviewing a real pull request
+# Buổi 03 — Code review từ một pull request thật
 
-Everyone received the same diff with the author’s name removed.
+Mỗi người nhận cùng một diff đã ẩn tên tác giả.
 
-After ten minutes of independent review, we grouped the comments by impact.
+Sau mười phút đọc độc lập, cả nhóm gom comment theo mức độ ảnh hưởng.
 
-## A question to start with
+## Một câu hỏi để bắt đầu
 
-If we merge this now, when might a user encounter a bug?
+Nếu merge ngay, tình huống nào khiến người dùng gặp lỗi?

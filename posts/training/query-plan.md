@@ -1,12 +1,12 @@
 <!-- date: 2026-12-12 -->
 
-# Session 04 — Reading query plans together
+# Buổi 04 — Đọc query plan cùng team
 
-We started with a slow query on the notes table. Everyone guessed how many rows the database would read to return the ten newest notes.
+Buổi này bắt đầu bằng một truy vấn chậm trên bảng notes. Mỗi người đoán xem database phải đọc bao nhiêu dòng để lấy mười bài mới nhất.
 
-We compared our guesses with the actual row count and tried adding an index to the sample data.
+Cả nhóm so sánh dự đoán với số dòng thực tế rồi thử thêm index trên bản dữ liệu mẫu.
 
-## Try it yourself
+## Bài tập tại chỗ
 
 ~~~sql
 EXPLAIN ANALYZE
@@ -14,4 +14,4 @@ SELECT * FROM notes
 ORDER BY created_at DESC LIMIT 10;
 ~~~
 
-Run the query again after adding an index on created_at. Does the plan still include a sort?
+Chạy lại sau khi thêm index cho created_at. Bước sort còn xuất hiện trong plan không?

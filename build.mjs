@@ -1,3 +1,4 @@
+import { translatePosts } from './translate.mjs'
 import { readFileSync, readdirSync, mkdirSync, writeFileSync, existsSync, cpSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import MarkdownIt from 'markdown-it'
@@ -29,7 +30,7 @@ for (const [index,dir] of dirs.entries()) {
     const path=folder+'/'+filename
     const match=/^([a-z0-9_-]+)(?:\.(en|vi))?\.md$/i.exec(filename)
     if (!match) throw Error('Invalid filename: '+path)
-    const slug=match[1], lang=(match[2]||'en').toLowerCase()
+    const slug=match[1], lang=(match[2]||'vi').toLowerCase()
     const post=posts.get(slug) || {slug,category:index+1}
     if (post.category!==index+1 || post[lang]) throw Error('Duplicate post slug or language: '+path)
     const source=readFileSync(path,'utf8').replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trim()
@@ -40,11 +41,16 @@ for (const [index,dir] of dirs.entries()) {
     const heading=text.match(/^#\s+(.+)/)
     const title=heading?.[1].trim() || slug.replaceAll('-',' ')
     const body=text.slice(heading?.[0].length||0).trim()
-    post[lang]={title,body:md.render(body),search:text.toLowerCase(),date}
+    post[lang]={title,source:body,body:md.render(body),search:text.toLowerCase(),date}
     posts.set(slug,post)
   }
 }
 const articles=[...posts.values()]
+translatePosts(articles,md)
+for (const article of articles) {
+  if (article.vi) delete article.vi.source
+  if (article.en) delete article.en.source
+}
 for (const article of articles) article.date=[article.en?.date,article.vi?.date].filter(Boolean).sort()[0]
 articles.sort((a,b)=>b.date.localeCompare(a.date)||a.slug.localeCompare(b.slug))
 const data=JSON.stringify(articles).replaceAll('<','\\u003c')

@@ -145,7 +145,7 @@ view.innerHTML=`
   <div class="tabs"><button onclick="go('home')">▤ index.md</button><button class="active" onclick="go('home')">↳ ${file(i)} &nbsp; ×</button></div>
   <div class="pathline"><button onclick="go('home')">~/notes</button> / <button onclick="go(slug(${k}))">${slug(k)}</button> / <em>${file(i)}</em><span class="push">[readonly]</span></div>
   <article>
-    <small class="meta"><em>[${slug(k)}]</em> &nbsp; ${d} &nbsp; ${fallback || locale.toUpperCase()}</small>
+    <small class="meta"><em>[${slug(k)}]</em> &nbsp; ${d} &nbsp; ${fallback || (articles[i][locale].auto?'EN · AI translation':locale.toUpperCase())}</small>
     <h2 lang="${locale}"><em>#</em> ${t}</h2>
     <div class="markdown" lang="${locale}">${body}</div>
     ${notes.length>1?`<button onclick="go(link(${next}))"><em>${tr('Read next','Đọc tiếp')} → ${notes[next][1]}</em></button>`:''}
