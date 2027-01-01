@@ -39,7 +39,7 @@ article{position:relative}
 #boot span+span{animation-delay:.28s}
 #boot small{color:var(--dim);margin-top:24px}
 @keyframes print{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
-@media(max-width:760px){.hero .ascii{font-size:min(3.35vw,15px)}.hero h1{line-height:1}.logo .ascii{font-size:5.8px}.reader~.bottom #type{display:none}.bottom{gap:7px}.bottom b{padding:5px 9px}}
+@media(max-width:760px){.hero .ascii{font-size:min(3.35vw,15px)}.hero h1{line-height:1}.reader~.bottom #type{display:none}.bottom{gap:7px}.bottom b{padding:5px 9px}}
 @media(max-width:460px){.reader~.bottom .push{font-size:0}.ascii{font-weight:700}}
 @media(prefers-reduced-motion:reduce){#boot span{animation:none}}
 .hero{padding:26px 0}
@@ -54,7 +54,7 @@ article{position:relative}
 }
 </style>
 <div id="boot" hidden role="button" tabindex="0" aria-label="Bỏ qua khởi động"></div><main><div class="title"><div class="lights"><i></i><i></i><i></i></div><span id="title"></span><span>1: zsh</span></div>
-<header><button class="logo" aria-label="nosgnoh — Trang chủ" onclick="go('home')"></button><nav></nav><button class="tools" onclick="palette()">Tìm kiếm <kbd>⌘ K</kbd></button></header>
+<header><button class="logo" aria-label="nosgnoh — Trang chủ" onclick="go('home')"><b>&gt;_</b></button><nav></nav><button class="tools" onclick="palette()">Tìm kiếm <kbd>⌘ K</kbd></button></header>
 <section><aside></aside><div id="view"></div></section>
 <div id="msg" role="status" hidden></div>
 <form class="cmd"><em>guest<span class="host">@nosgnoh</span></em><span id="pwd"></span><b>❯</b><input id="command" aria-label="Lệnh" placeholder="Gõ help để xem lệnh…" autocomplete="off" spellcheck="false"><button class="info">Enter ↵</button></form>
@@ -126,7 +126,6 @@ const wordmark=Array.from({length:7},(_,row)=>[...'nosgnoh'].map(ch=>
   letters[ch][row].toString(2).padStart(5,'0').replaceAll('1','#').replaceAll('0',' ')
 ).join(' ')).join('\n')
 const logo='<span class="ascii" aria-hidden="true">'+wordmark+'</span>'
-$('.logo').innerHTML=logo
 const boot=$('#boot')
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)')
 function introduce(){
