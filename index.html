@@ -1,0 +1,235 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>nosgnoh / notes</title>
+<style>
+*{box-sizing:border-box}body{--bg:#0c1111;--fg:#edf6ef;--dim:#9aaba7;--line:#283431;--ac:#74f9bc;--hi:#15312a;background:var(--bg);color:var(--fg);margin:0;font:14px/1.6 Menlo,monospace}button,input,a{font:inherit;color:inherit;background:none;border:none;cursor:pointer;text-decoration:none}button{padding:0;text-align:left}button:hover,a:hover,b,em,button[aria-pressed=true]{color:var(--ac)}em{font-style:normal}small{font-size:12px}main{width:min(1040px,89%);margin:auto}header,footer,nav,.row,.bar,.hero,.tools{display:flex;align-items:center;gap:22px}header,footer,.bar{justify-content:space-between}header{height:82px;border-bottom:1px solid var(--line)}.logo{font-size:18px;font-weight:bold}.logo b{background:var(--ac);color:var(--bg);padding:3px 6px;border-radius:4px}footer,.tools,nav,.meta,.date,.row i,.bar,aside{color:var(--dim);font-size:13px}kbd{border:1px solid var(--line);padding:3px 7px;border-radius:4px;font:12px Menlo}.hero{position:relative;justify-content:space-between;min-height:320px}.hero p,article p{font:17px/1.7 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:var(--dim)}h1{font-size:clamp(40px,6vw,78px);letter-spacing:-.075em;line-height:1.12;margin:14px 0}.hero svg{width:40%;max-height:284px}.bar{padding:14px 0;border-bottom:1px solid var(--line)}.bar strong{font-size:16px;color:var(--fg)}.row{width:100%;min-height:65px;border-bottom:1px solid var(--line);padding:9px 0}.row:hover{background:var(--hi)}.row span{font:500 17px/1.44 -apple-system,BlinkMacSystemFont,Arial,sans-serif;flex:1}.row i{font-style:normal}.tag{width:100px;font-size:12px;color:var(--ac)}.A .t2{color:#a7baff}.A .t3{color:#ffbf80}footer{padding:25px 0 72px}.switch{width:max-content;margin:10px auto;background:var(--bg);border:1px solid var(--line);padding:5px;display:flex;white-space:nowrap;border-radius:9px;box-shadow:0 6px 24px #0002;font-size:12px}.switch a{padding:7px 14px;border-radius:5px}.switch .on{background:var(--ac);color:var(--bg);font-weight:bold}
+article{max-width:680px;margin:46px auto 100px}h2{font:700 38px/1.23 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:-.035em}article p{color:var(--fg);font-size:18px}pre{padding:18px;background:var(--hi);white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid var(--ac)}input{width:100%;border-bottom:1px solid var(--ac);padding:16px 0;cursor:text}aside{display:none}
+.B{--bg:#141522;--line:#313249;--fg:#e0e4fa;--dim:#a2a6c5;--ac:#c3a4ff;--hi:#29273e}.B main{width:min(1220px,94%)}.B header{height:65px}.B section{display:grid;grid-template-columns:260px 1fr;min-height:calc(100vh - 130px)}.B aside{display:block;padding:24px 14px 24px 0;border-right:1px solid var(--line)}aside button{display:block;width:100%;padding:6px 9px}aside button[aria-pressed=true]{background:var(--hi)}aside .file{padding-left:26px;font-size:12px}aside strong{display:block;letter-spacing:2px;font-size:11px;margin:0 0 20px 8px}aside hr{border:0;border-bottom:1px solid var(--line);margin:24px 0}.B article{margin:36px auto;padding:0 20px}.B article h2{font: bold 34px/1.3 Menlo,monospace}.B article p{color:#c1c5df}.tabs{border-bottom:1px solid var(--line);font-size:13px;color:var(--dim)}.tabs button{padding:13px 20px;border-right:1px solid var(--line)}.tabs .active{background:var(--hi);border-top:2px solid var(--ac);color:var(--fg)}.B footer{border-top:1px solid var(--line);padding:14px 0 80px}.B .bar,.B .row{padding-inline:20px}.B pre{color:#95e6d5;line-height:1.9}.B article .meta{color:#95e6d5}.B article h3{color:var(--ac)}
+.C{--bg:#f6f3ea;--fg:#20211c;--dim:#656459;--ac:#b63910;--line:#cec9ba;--hi:#efe8d8}.C header{border-color:var(--fg)}.C h1{font:normal clamp(56px,8vw,108px)/1 Georgia;letter-spacing:-.08em}.C .hero{min-height:286px}.C .row{min-height:78px}.C .row span,.C h2,.C article p{font-family:Georgia,serif}.C .row span{font-size:24px;letter-spacing:-.025em}.C .bar{border-block:1px solid var(--fg)}.C .hero p{font:italic 20px/1.45 Georgia}.C .logo b{border-radius:0}.C article p{font-size:21px}
+@media(max-width:800px){.B section{display:block}.B aside{display:none}.B article{padding:0 5px}.B .bar,.B .row{padding-inline:0}.hero{min-height:260px}.hero svg{width:34%}.tools{gap:12px}nav{gap:12px}}
+@media(max-width:640px){header{height:auto;padding:18px 0;flex-wrap:wrap;gap:16px}nav{order:3;width:100%;justify-content:space-between;font-size:12px}.hero,.C .hero{min-height:225px}.hero svg{position:absolute;width:30%;right:-3%;top:22px}.hero p,.C .hero p{font-size:15px;margin-top:22px}.hero h1{font-size:9vw}.C h1{font-size:12vw}.row{display:grid;grid-template-columns:auto 1fr auto;gap:4px 10px;padding:14px 0}.row span{grid-row:2;grid-column:1/4}.C .row span{font-size:21px}.tag{width:auto}.row i{grid-column:3;grid-row:1}.bar strong,.bar,footer,.tools{font-size:11px}.switch a{padding:8px}.B header{height:auto}.B article h2,h2{font-size:27px}.tabs button{padding:10px}.logo{font-size:16px}.B main{width:90%}kbd{display:none}}
+
+body{background:#080d0d;--ac:#74f9bc;--line:#263531;--dim:#9aafa9;--hi:#142a23;--bg:#0c1212}
+main{width:min(1190px,95%);margin:22px auto;border:1px solid #34413f;border-radius:12px;overflow:hidden;background:var(--bg);box-shadow:0 20px 70px #0005}
+.title,.bottom,.cmd,.pathline{display:flex;align-items:center;gap:14px;font-size:12px}
+.title{padding:10px 18px;background:#182120;justify-content:space-between;color:var(--dim)}
+.lights{display:flex;gap:7px;width:74px}.lights i{width:11px;height:11px;background:#ff776c;border-radius:100%}.lights i+i{background:#f7c65f}.lights i+i+i{background:#65d99c}
+header{height:62px;padding:0 32px}.logo{font-size:16px}nav{gap:28px}nav button[aria-pressed=true]{text-decoration:underline;text-underline-offset:8px}
+#view{min-width:0}.home{padding:0 5% 19px}.hero{min-height:286px}.hero svg{max-height:255px}.hero h1{font-size:70px}.hero p{margin-bottom:0}.host{color:#9fbefb}.prompt{color:var(--ac)}.info{font-size:12px;color:var(--dim)}
+.row{min-height:54px;gap:19px}.row:last-child{border:0}.row:hover{background:#13251f}.row span{font-size:16px}.row i{font-style:normal;font-size:12px}.row:hover i{color:var(--ac)}.bar{padding:10px 0 15px}.bar strong{font-weight:400;font-size:15px}.t2{color:#b7b3ff}.t3{color:#ffc184}.tag{width:85px}
+.cmd{border-top:1px solid var(--line);height:52px;padding:0 24px;font-size:14px;gap:10px}.cmd input{cursor:text;flex:1;width:40px;padding:5px;border:none;outline:none;caret-color:var(--ac)}.cmd:focus-within{box-shadow:inset 0 0 0 1px #74f9bc77}.cmd input::placeholder{color:#8fa49d}.bottom{background:#1b2b27;gap:18px;color:#b6c9c1;padding-right:18px}.bottom b{padding:4px 16px;background:var(--ac);color:#092219}.push{margin-left:auto}.bottom button{padding:4px 0}
+.reader{display:grid;grid-template-columns:255px 1fr}.reader aside{display:block;background:#0a1010;border-right:1px solid var(--line);padding:22px 12px}.folder{color:#d2e1da;margin-top:5px}.file{color:#9fb2ac;padding:6px 0 6px 27px}.file[aria-pressed=true]{border-left:2px solid var(--ac);padding-left:25px}.file em{padding-right:7px}.tabs{background:#0a1010}.tabs .active{background:var(--bg)}.tabs button{padding:12px 19px}.pathline{color:var(--dim);padding:11px 24px;border-bottom:1px solid var(--line)}
+article{max-width:750px;margin:30px auto 40px;padding:0 20px}article p{color:#c5d2ce;font-size:17px;line-height:1.74}h2{font:700 32px/1.35 Menlo,monospace;margin:12px 0 19px}h3{margin-top:25px;font-size:19px}pre{background:#101d1b;margin:0;border:0;color:#d3e4df;padding:13px 0;line-height:1.7;font-size:13px}pre span{display:block;padding:0 14px 0 52px;position:relative}pre span:before{content:attr(data-n);position:absolute;left:18px;color:#779089}pre i{color:#c3b1ff;font-style:normal}pre u{color:#ffce8f;text-decoration:none}.code{border:1px solid #2d413c;border-radius:7px;overflow:hidden}.cap{font-size:12px;color:var(--dim);display:flex;justify-content:space-between;padding:7px 16px;background:#1b2a27}
+dialog{background:#101b19;color:var(--fg);border:1px solid #405a52;border-radius:10px;width:min(94%,680px);padding:24px}dialog::backdrop{background:#0009}dialog .row i{display:none}dialog input{outline:none}#msg{padding:10px 24px;border-top:1px solid var(--line);color:#b7d4c7;white-space:pre-wrap;font-size:13px}
+@media(max-width:940px){.reader{grid-template-columns:215px 1fr}.reader aside{padding-inline:4px}.row i{display:none}header{padding:0 15px}nav{gap:12px}.hero h1{font-size:56px}}
+@media(max-width:760px){main{width:100%;border:0;border-radius:0;margin:0}.reader{display:block}.reader aside{display:none}.hero h1{font-size:9vw}.hero{min-height:222px}.row{gap:5px 12px}.title{font-size:10px;padding:10px 14px}.lights{width:51px}.lights i{width:9px;height:9px}.bottom,.cmd{gap:9px;font-size:11px;padding-right:10px}.cmd{padding-left:12px;font-size:13px}.cmd .info,.cmd .host,.bottom .optional,.pathline .push{display:none}.bar strong{font-size:12px}header{height:auto;padding:15px 16px}.tabs button{padding:12px}.pathline{padding:10px 16px;font-size:11px;gap:8px}article{padding:0 16px}h2{font-size:25px}pre{font-size:11px}pre span{padding-left:33px}pre span:before{left:10px}.hero svg{top:38px}.hero p{margin-top:19px}.hero .prompt{font-size:12px}.home{padding-bottom:8px}}
+
+main{overflow:clip}
+.ascii{white-space:pre;font:bold 7px/.9 Menlo,monospace;letter-spacing:0;color:var(--ac);display:block}
+.hero .ascii{font-size:clamp(11px,1.7vw,21px);margin:22px 0}
+.reader~.bottom{position:sticky}.bottom{position:static;bottom:0;z-index:2;min-height:30px;box-shadow:0 -1px var(--line)}
+#progress{color:var(--ac);white-space:nowrap}
+#progress:empty{display:none}
+#meter{position:absolute;bottom:100%;height:2px;background:var(--ac);left:0}
+article{position:relative}
+#cursor{position:absolute;left:5px;height:17px;width:3px;background:var(--ac);transform:translateY(-50%)}
+#msg{font-size:clamp(10px,2.9vw,13px);padding:14px;color:var(--ac);overflow-wrap:anywhere}
+#boot{position:fixed;inset:0;z-index:4;background:#080d0d;place-content:center;color:var(--ac);cursor:pointer}
+#boot:not([hidden]){display:grid}
+#boot .ascii{font-size:clamp(10px,3.6vw,23px);margin-bottom:24px}
+#boot span{animation:print .2s steps(12) both;white-space:nowrap;overflow:hidden}
+#boot span+span{animation-delay:.28s}
+#boot small{color:var(--dim);margin-top:24px}
+@keyframes print{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@media(max-width:760px){.hero .ascii{font-size:2.36vw}.hero h1{line-height:1}.logo .ascii{font-size:5.8px}.reader~.bottom #type{display:none}.bottom{gap:7px}.bottom b{padding:5px 9px}}
+@media(max-width:460px){.reader~.bottom .push{font-size:0}.hero svg{top:24px}.ascii{font-weight:700}}
+@media(prefers-reduced-motion:reduce){#boot span{animation:none}}
+</style>
+<div id="boot" hidden role="button" tabindex="0" aria-label="Bỏ qua khởi động"></div><main><div class="title"><div class="lights"><i></i><i></i><i></i></div><span id="title"></span><span>1: zsh</span></div>
+<header><button class="logo" aria-label="nosgnoh — Trang chủ" onclick="go('home')"></button><nav></nav><button class="tools" onclick="palette()">Tìm kiếm <kbd>⌘ K</kbd></button></header>
+<section><aside></aside><div id="view"></div></section>
+<div id="msg" role="status" hidden></div>
+<form class="cmd"><em>guest<span class="host">@nosgnoh</span></em><span id="pwd"></span><b>❯</b><input id="command" aria-label="Lệnh" placeholder="Gõ help để xem lệnh…" autocomplete="off" spellcheck="false"><button class="info">Enter ↵</button></form>
+<div class="bottom"><b id="mode"></b><span>⑂ main</span><span class="optional" id="stats"></span><span class="push">UTF-8</span><span id="progress"></span><i id="meter"></i><span id="type"></span><button onclick="run('help')">? help</button></div></main>
+<dialog><div class="bar"><em>❯ find ~/notes</em><button onclick="$('dialog').close()">Đóng [esc]</button></div><input id="query" placeholder="Tìm tên bài, file hoặc nội dung…" aria-label="Tìm bài"><div id="hits"></div></dialog>
+<script>
+const theme='A', editor=theme==='B', paper=theme==='C', $=s=>document.querySelector(s)
+document.body.className=theme
+const cats=['Tất cả','Tech','Training','Blog'],notes=[
+[1,'Vì sao một request lại chạy hai lần?','retry-safe','18.12.26','Mình bấm lưu một lần. Trong log có hai dòng POST cách nhau đúng ba giây. Điều kỳ lạ là cả hai đều trả về 201.','Ba giây là thời gian chờ của client. Lần ghi đầu tiên đã thành công, nhưng phản hồi về quá muộn. Client thử lại và server tạo thêm một bản ghi.','Giữ nguyên khóa khi thử lại','const key = crypto.randomUUID()\n\nawait retry(() => fetch("/notes", {\n  method: "POST", body,\n  headers: { "Idempotency-Key": key }\n}))','Mình đặt key bên ngoài hàm retry. Phía server dùng ràng buộc duy nhất theo user và key để chỉ ghi một lần, sau đó trả lại kết quả đã lưu cho lần thử tiếp theo.'],
+[2,'Buổi 04 — Đọc query plan cùng team','query-plan','12.12.26','Buổi này bắt đầu bằng một truy vấn chậm trên bảng notes. Mỗi người đoán xem database phải đọc bao nhiêu dòng để lấy mười bài mới nhất.','Cả nhóm so sánh dự đoán với số dòng thực tế rồi thử thêm index trên bản dữ liệu mẫu.','Bài tập tại chỗ','EXPLAIN ANALYZE\nSELECT * FROM notes\nORDER BY created_at DESC LIMIT 10;','Chạy lại sau khi thêm index cho created_at. Bước sort còn xuất hiện trong plan không?'],
+[3,'Một tháng không mở dashboard vào buổi sáng','slow-mornings','07.12.26','Có hôm mình mở laptop để viết, rồi dành bốn mươi phút nhìn biểu đồ của hôm qua.','Mình thử để sẵn một file nháp trên màn hình vào cuối ngày. Sáng hôm sau, con trỏ nằm đúng chỗ câu văn còn dang dở.','Thứ mình giữ lại','','Trước khi đóng máy, mình viết một câu hỏi cho ngày mai. Việc bắt đầu dễ hơn hẳn.'],
+[1,'Git bisect và lần săn bug lúc nửa đêm','git-bisect','29.11.26','Bản release cũ vẫn chạy. Nhánh main thì lỗi. Ở giữa là 86 commit.','Mình viết một test nhỏ tái hiện lỗi rồi để Git chia đôi khoảng tìm kiếm.','Chạy test tự động','git bisect start HEAD v1.2.0\ngit bisect run npm test\ngit bisect reset','Test phải trả mã thoát khác 0 khi gặp lỗi.'],
+[2,'Buổi 03 — Code review từ một pull request thật','code-review','21.11.26','Mỗi người nhận cùng một diff đã ẩn tên tác giả.','Sau mười phút đọc độc lập, cả nhóm gom comment theo mức độ ảnh hưởng.','Một câu hỏi để bắt đầu','','Nếu merge ngay, tình huống nào khiến người dùng gặp lỗi?'],
+[3,'Ghi chép để sáu tháng sau vẫn hiểu','writing','14.11.26','Mình từng có một thư mục đầy lệnh shell không kèm lời giải thích.','Sáu tháng sau, mình không còn nhớ lệnh nào dành cho môi trường nào.','Mẫu ghi chép mới','','Ghi triệu chứng trước, sau đó là cách kiểm tra và kết quả mong đợi.']]
+function art(){
+let s='<svg aria-hidden="true" viewBox="0 0 400 250">'
+if(paper){
+s+='<circle cx="268" cy="94" r="64" fill="#e45324"/>'
+for(let j=0;j<35;j++){
+let d='M0 224'
+for(let i=0;i<=400;i+=2){let y=214- Math.sin(Math.PI*i/400)**.7*((34-j*.8)+95*Math.exp(-(((i-151-j*2)/53)**2))+49*Math.exp(-(((i-286+j)/40)**2))+6*Math.sin(i/13+j*.14)+3*Math.sin(i/6+j*.21))*(1-j/42)
+d+='L'+i+' '+y}
+s+='<path d="'+d+'L400 225H0Z" fill="var(--bg)" stroke="currentColor" stroke-width="1.15"/>'}
+}else{
+s+='<defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#26433a"/></pattern></defs><rect width="400" height="250" fill="url(#dots)"/><g stroke="#74f9bc" stroke-width="3" fill="#0c1916" stroke-linejoin="bevel">'
+s+='<path fill="#173c30" d="M115 48L167 22H291L291 158L242 184H115Z"/><path d="M115 48H242V184H115Z"/><path d="M242 48L291 22M242 184L291 158"/><rect x="129" y="62" width="99" height="82" rx="14" fill="#20503f"/><rect x="135" y="68" width="87" height="70" rx="12"/><path stroke-width="6" d="M155 88l15 14-15 14M179 115h22M185 164h41M132 164h7"/><path d="M127 185v9h106v-10M233 194l47-25v-5M105 198h132l-34 27H70Z" fill="#214e40"/><path d="M70 225v8h133l34-27v-8M203 225v8M114 185Q34 179 91 213"/>'
+for(let i=0;i<7;i++)s+='<path d="M'+(254+i*4.5)+' '+(72-i*2.4)+'v29"/>'
+for(let j=0;j<3;j++)for(let i=0;i<11;i++)s+='<path d="M'+(106+i*11-j*8)+' '+(204+j*7)+'h'+(j===2&&i===3?46:7)+'"/>'
+s+='<path d="M281 171C362 159 341 202 309 204M270 219q9-24 36-18l13 10-24 17h-25Z"/><path d="M287 208l14 9M294 211l11-8"/>'
+for(let [x,y,r] of [[60,85,11],[339,118,13],[88,132,5],[313,61,5],[86,34,4]])s+='<path fill="#74f9bc" d="M'+x+' '+(y-r)+'l2 '+(r-2)+' '+(r-2)+' 2 -'+(r-2)+' 2 -2 '+(r-2)+' -2 -'+(r-2)+' -'+(r-2)+' -2 '+(r-2)+' -2Z"/>'
+s+='</g>'}
+return s+'</svg>'}
+const view=$('#view'),slug=n=>cats[n].toLowerCase(), file=i=>notes[i][2]+'.md', link=i=>'note/'+notes[i][2]
+function go(path){$('dialog').close();if(location.hash==="#"+path)render();else location.hash=path}
+function rows(ids){return ids.map(i=>{
+let [k,t,f,d]=notes[i]
+return '<button class="row" onclick="go(link('+i+'))"><small class="date">'+d+'</small><small class="tag t'+k+'">['+slug(k)+']</small><span>'+t+'</span><i>'+f+'.md ↗</i></button>'}).join('')||'<p>Không tìm thấy bài phù hợp.</p>'}
+function render(){
+let path=location.hash.slice(1),i=notes.findIndex((_,j)=>link(j)===path),reading=i>=0,c=reading?notes[i][0]:Math.max(0,cats.findIndex(x=>x.toLowerCase()===path)),dir=c?'~/notes/'+slug(c):'~'
+$('#msg').hidden=true
+$('section').className=reading?'reader':''
+$('nav').innerHTML=['home','tech','training','blog'].map((x,n)=>'<button aria-pressed="'+(c===n)+'" onclick="go(this.dataset.p)" data-p="'+x+'">'+(n?'./':'~/')+x+'</button>').join('')
+$('#title').textContent='nosgnoh — '+(reading?'nvim '+file(i):dir+' — zsh')
+$('#pwd').textContent=dir
+$('#mode').textContent=reading?'NORMAL':'SHELL'
+$('#type').textContent=reading?'Markdown':'zsh'
+$('#stats').textContent=reading?file(i):'6 files'
+if(!reading){
+let ids=notes.map((_,j)=>j).filter(j=>!c||notes[j][0]===c)
+view.innerHTML='<div class="home"><div class="hero"><div><span class="prompt">guest<span class="host">@nosgnoh</span> ~ ❯ </span>whoami<h1 aria-label="nosgnoh">'+logo+'</h1><p>Ghi chép của một dev về những lần debug,<br>những buổi training và chuyện ngoài code.</p></div>'+art()+'</div><div class="bar"><strong><em>❯</em> ls <span class="host">-lt</span> ~/notes/'+(c?slug(c)+'/':'')+'</strong><span>'+ids.length+' bài viết</span></div>'+rows(ids)+'</div>'
+}else{
+let [k,t,f,d,a,b,h,code,z]=notes[i]
+$('aside').innerHTML='<strong>EXPLORER</strong><button onclick="go(\'home\')">⌄ &nbsp; ~/notes</button>'+cats.slice(1).map((x,n)=>'<button class="folder" onclick="this.nextElementSibling.hidden=!this.nextElementSibling.hidden;this.firstChild.textContent=this.nextElementSibling.hidden?\'›  \':\'⌄  \'"><span>⌄ </span><small class="t'+(n+1)+'">▱</small> '+x.toLowerCase()+'/</button><div>'+notes.map(([cat],j)=>cat===n+1?'<button class="file" aria-pressed="'+(i===j)+'" onclick="go(link('+j+'))"><em>'+(i===j?'›':'·')+'</em>'+file(j)+'</button>':'').join('')+'</div>').join('')+'<hr><strong>OUTLINE</strong><button onclick="scrollTo(0,0)"><em>#</em> Mở đầu</button><button onclick="$(\'h3\').scrollIntoView()"><em>##</em> '+h+'</button>'
+let block=code.split('\n').map((line,n)=>'<span data-n="'+(n+1)+'">'+(line.replace(/("[^"]*")|(const|await)|(fetch|retry|randomUUID)/g,(m,s,key)=>s?'<u>'+m+'</u>':key?'<i>'+m+'</i>':'<em>'+m+'</em>')||' ')+'</span>').join('')
+view.innerHTML='<div class="tabs"><button onclick="go(\'home\')">▤ index.md</button><button class="active" onclick="go(\'home\')">↳ '+file(i)+' &nbsp; ×</button></div><div class="pathline"><button onclick="go(\'home\')">~/notes</button> / <button onclick="go(slug('+k+'))">'+slug(k)+'</button> / <em>'+file(i)+'</em><span class="push">[readonly]</span></div><article><small class="meta"><em>['+slug(k)+']</em> &nbsp; '+d+'</small><h2><em>#</em> '+t+'</h2><p>'+a+'</p><p>'+b+'</p><h3><em>##</em> '+h+'</h3>'+(code?'<div class="code"><div class="cap"><em>'+({0:'JS &nbsp; client.js',1:'SQL &nbsp; query.sql',3:'$ &nbsp; git.sh'}[i])+'</em><button id="copy">Copy</button></div><pre>'+block+'</pre></div>':'')+'<p>'+z+'</p><button onclick="go(link('+(i+1)%notes.length+'))"><em>Đọc tiếp → '+notes[(i+1)%notes.length][1]+'</em></button></article>'
+if(code)$('#copy').onclick=async e=>{let el=e.target;try{await navigator.clipboard.writeText(code);el.textContent='Đã sao chép'}catch{el.textContent='Hãy chọn code để sao chép'}}
+}
+scrollTo(0,0);resetReader()}
+function palette(q=''){$('dialog').showModal();$('#query').value=q;$('#query').oninput();$('#query').focus()}
+$('#query').oninput=()=>$('#hits').innerHTML=rows(notes.map((_,i)=>i).filter(i=>notes[i].join(' ').toLowerCase().includes($('#query').value.toLowerCase())))
+$('#query').onkeydown=e=>{if(e.key==='Enter')$('#hits button')?.click()}
+function run(value){
+let [cmd,...args]=value.trim().split(/\s+/),arg=args.join(' ').replace(/\/$/,'').split('/').pop(),idx=notes.findIndex((n,i)=>file(i)===arg||n[2]===arg)
+if(cmd==='boot')return startBoot()
+if(cmd==='find')return palette(args.join(' '))
+if(['cat','vim','nvim'].includes(cmd)&&idx>=0)return go(link(idx))
+if(['cd','ls','whoami',':q'].includes(cmd)&&['~','..','','notes','tech','training','blog','home'].includes(arg))return go(['tech','training','blog'].includes(arg)?arg:'home')
+$('#msg').hidden=cmd==='clear'
+const extras={
+  sudo:'guest is not in the sudoers file.\nSự việc đã được báo cáo cho… con mèo đang ngủ trên bàn phím.',
+  neofetch:wordmark+'\n\nguest@nosgnoh\nOS       nosgnohOS 1.0 (web)\nShell    notes-sh\nEditor   Neovim [readonly]\nNotes    '+notes.length+' files / 3 folders\nUptime   '+Math.floor(performance.now()/1000)+'s',
+  'man nosgnoh':'NOSGNOH(1)     Sổ tay của một dev\n\nNAME    nosgnoh — người biến bug thành bài viết\nUSAGE   Đọc tech để tìm bug, training để kể lại, blog để quên đi.\nKEYS    j / k  xuống / lên · gg / G  đầu / cuối bài\nBUGS    Thỉnh thoảng quên ngủ khi debug.\nSEE ALSO    neofetch, sudo, help'
+}
+const key=cmd==='sudo'?'sudo':value.trim()
+$('#msg').textContent=Object.hasOwn(extras,key)?extras[key]:cmd==='help'?'ls   ·   cd tech   ·   cd training   ·   cd blog   ·   cd ~   ·   cat retry-safe.md   ·   find git   ·   clear\nVim    j / k  xuống / lên    gg / G  đầu / cuối bài\nThử    sudo   ·   neofetch   ·   man nosgnoh   ·   boot':'Không tìm thấy lệnh hoặc file. Gõ help để xem ví dụ.'
+scrollTo(0,document.body.scrollHeight)}
+$('form').onsubmit=e=>{e.preventDefault();let val=$('#command').value;$('#command').value='';$('#command').blur();run(val)}
+// Five-bit glyphs form a seven-line ASCII signature.
+const letters={
+  n:[17,25,25,21,19,19,17], o:[14,17,17,17,17,17,14],
+  s:[15,16,16,14,1,1,30], g:[14,17,16,23,17,17,14],
+  h:[17,17,17,31,17,17,17]
+}
+const wordmark=Array.from({length:7},(_,row)=>[...'nosgnoh'].map(ch=>
+  letters[ch][row].toString(2).padStart(5,'0').replaceAll('1','#').replaceAll('0',' ')
+).join(' ')).join('\n')
+const logo='<span class="ascii" aria-hidden="true">'+wordmark+'</span>'
+$('.logo').innerHTML=logo
+const boot=$('#boot')
+let timer
+function stopBoot(){
+  clearTimeout(timer)
+  boot.hidden=true
+  $('main').inert=false
+}
+function startBoot(){
+  boot.innerHTML=logo+'<span>[ ok ] Mounting ~/notes</span><span>[ ok ] Welcome, guest_</span><small>Nhấn phím bất kỳ để bỏ qua</small>'
+  boot.hidden=false
+  $('main').inert=true
+  boot.focus({preventScroll:true})
+  timer=setTimeout(stopBoot,1350)
+}
+boot.onclick=stopBoot
+
+// Count actual text rows, including wrapped prose and code.
+let lines=[],current=0,pendingScroll=null,lastG=-Infinity
+function measure(){
+  const article=$('article')
+  if(!article)return
+  const top=article.getBoundingClientRect().top
+  const range=document.createRange()
+  lines=[]
+  for(const el of article.querySelectorAll('h2,p,h3,pre span')){
+    range.selectNodeContents(el)
+    for(const rect of range.getClientRects()){
+      const y=rect.top+rect.height/2-top
+      if(!lines.length||y-lines.at(-1)>7)lines.push(y)
+    }
+  }
+}
+function showLine(n){
+  current=Math.max(0,Math.min(lines.length-1,n))
+  const pct=lines.length?Math.round(100*(current+1)/lines.length):0
+  $('#progress').textContent=lines.length?'Ln '+(current+1)+'/'+lines.length+' · '+pct+'%':''
+  $('#meter').style.width=pct+'%'
+  if(lines.length)$('#cursor').style.top=lines[current]+'px'
+}
+function resetReader(){
+  lines=[]
+  lastG=-Infinity
+  pendingScroll=null
+  if($('article')){
+    $('article').insertAdjacentHTML('beforeend','<i id="cursor" aria-hidden="true"></i>')
+    measure()
+  }
+  showLine(0)
+}
+function syncScroll(){
+  if(!lines.length)return
+  if(pendingScroll!==null && Math.abs(scrollY-pendingScroll)<1)return
+  pendingScroll=null
+  const end=Math.min(document.documentElement.scrollHeight-innerHeight,
+    $('article').getBoundingClientRect().top+scrollY+lines.at(-1)-innerHeight+85)
+  if(end>0)showLine(Math.round((lines.length-1)*scrollY/end))
+  else if(scrollY>0)showLine(lines.length-1)
+  else showLine(0)
+}
+addEventListener('scroll',syncScroll,{passive:true})
+addEventListener('resize',()=>{
+  if(!lines.length)return
+  const fraction=current/(lines.length-1)
+  measure()
+  showLine(Math.round(fraction*(lines.length-1)))
+})
+function jump(n){
+  showLine(n)
+  const y=$('#cursor').getBoundingClientRect().top
+  if(!current)scrollTo(0,0)
+  else if(current===lines.length-1)scrollTo(0,document.body.scrollHeight)
+  else if(y<70||y>innerHeight-100)scrollBy(0,y-innerHeight*.45)
+  pendingScroll=scrollY
+}
+document.onkeydown=e=>{
+  if(!boot.hidden){e.preventDefault();stopBoot();return}
+  if($('dialog').open||e.isComposing)return
+  if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault();palette();return}
+  if(e.key==='Escape')$('#command').blur()
+  if(e.target.closest('input,textarea,[contenteditable]')||e.metaKey||e.ctrlKey||e.altKey)return
+  if(e.key==='/'){e.preventDefault();$('#command').focus();return}
+  if(!lines.length)return
+  const now=performance.now()
+  if(e.key==='g'&&now-lastG>650){lastG=now;return}
+  lastG=-Infinity
+  if(['j','k','g','G'].includes(e.key)){
+    e.preventDefault()
+    jump(({j:current+1,k:current-1,g:0,G:lines.length-1})[e.key])
+  }
+}
+onhashchange=render
+render()
+try{
+  if(!localStorage.getItem('nosgnoh:booted')){
+    localStorage.setItem('nosgnoh:booted','1')
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches)startBoot()
+  }
+}catch{/* Storage disabled: keep the page immediately accessible. */}
+</script></html>
